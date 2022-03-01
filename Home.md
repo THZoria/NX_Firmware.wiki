@@ -1,7 +1,7 @@
 Welcome to the NX_Firmware wiki!
 # Changelog
 
-Added versions 13.2.0
+Added versions 13.2.1
 
 # Changelog 13.2.1
 

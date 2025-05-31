@@ -1,6 +1,6 @@
 # System Titles
 
-µThe following titles were updated:
+The following titles were updated:
 Sysmodules: hid, ldn, creport, omm.
 [NPDM](https://switchbrew.org/wiki/NPDM) changes (besides usual version-bump): none.
 

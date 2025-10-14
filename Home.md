@@ -3,7 +3,7 @@ Welcome to the NX_Firmware wiki!
 
 Added versions 20.1.0
 
-# Changelog 14.0.0
+# Changelog 20.1.0
 
 General system stability improvements to enhance the user's experience.
 
